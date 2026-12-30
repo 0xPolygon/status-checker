@@ -1,4 +1,4 @@
-FROM golang:1.26.10-bookworm AS builder
+FROM golang:1.27.5-bookworm AS builder
 WORKDIR /app
 COPY . .
 ENV CGO_ENABLED=1 GOOS=linux
