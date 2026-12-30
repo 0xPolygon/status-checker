@@ -1,0 +1,25 @@
+version: 2
+
+multi-ecosystem-groups:
+  all-deps:
+    schedule:
+      interval: weekly
+
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    patterns:
+      - "*"
+    multi-ecosystem-group: all-deps
+
+  - package-ecosystem: docker
+    directory: "/"
+    patterns:
+      - "*"
+    multi-ecosystem-group: all-deps
+
+  - package-ecosystem: gomod
+    directory: "/"
+    patterns:
+      - "*"
+    multi-ecosystem-group: all-deps
