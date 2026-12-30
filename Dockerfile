@@ -10,7 +10,7 @@ RUN go install github.com/antithesishq/antithesis-sdk-go/tools/antithesis-go-ins
 
 # https://hub.docker.com/r/minhdvu/toolbox
 # https://github.com/0xPolygon/kurtosis-cdk/blob/main/docker/toolbox.Dockerfile
-FROM ghcr.io/0xpolygon/kurtosis-cdk-toolbox:0.0.14
+FROM ghcr.io/0xpolygon/kurtosis-cdk-toolbox:0.0.15
 COPY --from=builder /gen/customer/status-checker /usr/bin/status-checker
 COPY --from=builder /gen/symbols/ /symbols/
 # Same pinned toolchain as the builder, rather than the distro's golang-go.
